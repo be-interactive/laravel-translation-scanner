@@ -2,10 +2,6 @@
 
 All notable changes to `translation-scanner` will be documented in this file.
 
-## v5.6.11 - 2026-12-07
-
-**Full Changelog**: https://github.com/be-interactive/laravel-translation-scanner/compare/v5.6.10...v5.6.11
-
 ## v1.1.1 - 2025-05-15
 
 ### What's Changed
